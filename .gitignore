@@ -1,0 +1,4 @@
+android/.kotlin/
+build/
+.dart_tool/
+android/local.properties
